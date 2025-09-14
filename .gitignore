@@ -1,0 +1,32 @@
+print("                  ")
+
+print("Merhaba! hadi sınav notunu hangi harf notuna karşılık geldiğini bulalım.")
+print("                  ")
+snot=int(input("notunuzu girin: "))
+
+
+if snot<60:
+    print("sınav notun F ")
+    print("sakın moralini bozma bir sonraki sefere daah iyisini yap! <3")
+
+elif snot >= 60 and snot <70 :
+      print("sınav notun D ")
+      print("biraz daha çabalamalısın! <3")
+
+
+elif snot >=70 and snot <80 :
+      print("sınav notun C ")
+      print("iyi ilerliyorsun! <3")
+
+
+elif snot >=80 and snot <90 :
+      print("sınav notun B ")
+      print("Harika bir not ! <3")
+
+
+elif snot >=90 and snot <=100:
+      print("sınav notun A ")
+      print("SEN BİR NUMARASIN <3")
+
+else: 
+      print("geçersiz giriş")
